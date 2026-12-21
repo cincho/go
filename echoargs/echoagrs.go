@@ -1,3 +1,6 @@
+/**
+ * This programs echoes any arguments supplied.
+ */
 package main
 
 import (
